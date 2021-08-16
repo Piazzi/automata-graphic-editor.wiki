@@ -38,3 +38,25 @@ Abaixo temos o exemplo de um AFN.
 
 ![afn](https://user-images.githubusercontent.com/60951272/129511709-beaebfdb-ae81-48cf-a4bd-b91a7775429b.png)
 
+* **Salvar e Exportar**
+
+É possível salvar os autômatos desenvolvidos em Graphic Editor e acessá-los posteriormente.                                                                              
+> Clicando em _Salvar_, no menu _Arquivo_, ou pressionando **CTRL + S**.                                                                                                         
+> Você pode salvar o seu autômato na pasta de sua preferência e quando quiser pode abrir ele novamente no editor, clicando em _Abrir_, no menu _Arquivo_.             
+> Também é possível exportar os autômatos nos formatos SVG ou XML. É só clicar no menu _Arquivo_ e depois selecionar a opção _Exportar_. Vai abrir uma tela para selecionar a opção desejada, assim como no exemplo abaixo.
+
+
+![telaExportar](https://user-images.githubusercontent.com/60951272/129511920-fb75dffb-f41d-4efa-b6b4-06f487add1c0.png)
+
+**Importar**
+
+Você também pode importar autômatos que já estão salvos no seu computador para o Automata Graphic Editor.                                                           
+> Clicando em _Importar_, no menu _Arquivo_.                                                                                                                              
+> Uma vez carregado o autômato, é possível editá-lo e salvá-lo novamente em seu computador.                                                                    
+> Após editar um autômato importado, é possível exportá-lo em algum outro formato diferente do que estava anteriormente. Vale lembrar que os formatos suportados são SVG e XML.               
+
+
+![telaImportar](https://user-images.githubusercontent.com/60951272/129512157-a2291ef2-de89-4259-8761-5fb210f2dc77.png)    
+
+                                                                                                        
+                                                                                               
