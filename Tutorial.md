@@ -48,7 +48,7 @@ Abaixo temos o exemplo de um AFN.
 
 ![telaExportar](https://user-images.githubusercontent.com/60951272/129511920-fb75dffb-f41d-4efa-b6b4-06f487add1c0.png)
 
-**Importar**
+* **Importar**
 
 Você também pode importar autômatos que já estão salvos no seu computador para o Automata Graphic Editor.                                                           
 > Clicando em _Importar_, no menu _Arquivo_.                                                                                                                              
