@@ -58,5 +58,14 @@ Você também pode importar autômatos que já estão salvos no seu computador p
 
 ![telaImportar](https://user-images.githubusercontent.com/60951272/129512157-a2291ef2-de89-4259-8761-5fb210f2dc77.png)    
 
-                                                                                                        
-                                                                                               
+* **Entrada**                                                                                               
+
+Temos também a opção de _Input_, onde o usuário digita a string desejada e o sistema verifica se ela faz parte do autômato ou não.
+
+No exemplo a seguir verificamos que a string digitada faz parte do autômato e a seguinte mensagem é emitida: _"The automata accept this string!"_  
+
+![Input aceito](https://user-images.githubusercontent.com/60951272/129779470-3cdda399-6df8-4d4a-b12b-187c302bed4f.png)
+
+Já no próximo exemplo, a string digitada não faz parte do autômato e o sistema faz esse aviso com a seguinte mensagem: _"The automata doesn't this string!"_
+
+![input rejeitado](https://user-images.githubusercontent.com/60951272/129779466-abc7079a-a7cf-429a-9a24-e78276299540.png)                                                                
